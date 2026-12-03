@@ -1,0 +1,36 @@
+[
+  {
+    "scenario": "transition",
+    "forcing_max": 0.5,
+    "transition_time_x_crosses_zero": 38.42,
+    "first_alert_time": null,
+    "lead_time_to_transition": null,
+    "alerts_before_transition": 0,
+    "status_counts": {
+      "UNCERTAIN": 170,
+      "NONE": 10
+    },
+    "reason_counts": {
+      "candidate_closing_interval_not_contained": 170,
+      "no_pair_passed_candidate_checks": 10
+    },
+    "windows": 180
+  },
+  {
+    "scenario": "control",
+    "forcing_max": 0.3,
+    "transition_time_x_crosses_zero": null,
+    "first_alert_time": null,
+    "lead_time_to_transition": null,
+    "alerts_before_transition": 0,
+    "status_counts": {
+      "UNCERTAIN": 177,
+      "NONE": 3
+    },
+    "reason_counts": {
+      "candidate_closing_interval_not_contained": 177,
+      "no_pair_passed_candidate_checks": 3
+    },
+    "windows": 180
+  }
+]
