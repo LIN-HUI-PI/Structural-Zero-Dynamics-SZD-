@@ -26,7 +26,7 @@ The repository does **not** claim:
 
 - [Core specification](specs/SZD_Core_Spec_v0.1.md)
 - [Experiment protocol](specs/SZD_Experiment_Protocol_v0.1.md)
-- [Research summary](reports/Structural_Zero_Dynamics_SZＤ_研究總整理_v0.1.md)
+- [Research summary](reports/Structural_Zero_Dynamics_SZD_研究總整理_v0.1.md)
 - [Independent reproduction record](reports/independent_review_chatgpt_full_reproduction_2026-11-30.md)
 
 ## Repository layout｜目錄
