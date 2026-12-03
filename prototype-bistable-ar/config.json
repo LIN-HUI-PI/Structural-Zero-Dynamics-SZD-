@@ -1,0 +1,25 @@
+{
+  "seed": 20261203,
+  "dt": 0.01,
+  "duration": 40.0,
+  "initial_state": -1.0,
+  "observation_noise": 0.02,
+  "ar_order": 4,
+  "window_points": 400,
+  "stride_points": 20,
+  "bootstrap_samples": 40,
+  "scenarios": {
+    "transition": {"forcing_max": 0.5},
+    "control": {"forcing_max": 0.3}
+  },
+  "detector": {
+    "variant": "D",
+    "alpha": 0.5,
+    "warning_horizon": 1.0,
+    "g_min": 2.0,
+    "closing_band": [0.5, 1.5],
+    "eta_max": 0.2,
+    "q_domain": 0.9
+  }
+}
+
