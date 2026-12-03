@@ -1,0 +1,5 @@
+phase 1: 182274 windows; selected ('A', 2, (0.5, 1.5), None)
+phase 1: 182274 windows; selected ('B', 2, (0.5, 1.5), 0.2)
+frozen before phase 2: bd06cb2270ea9d805722699fb88fb4e19580f264915d8db13082db5cf484ea99
+phase 2: 651136 windows
+Six workers and four workers produced identical calibration and per-system CSV files.
