@@ -40,6 +40,10 @@ raw/                    raw window-level outputs (imported without modification)
 src/                    executable implementations
 ```
 
+## Executable detector｜可執行偵測器
+
+[SZD Detector v0.1](detector-v0.1/) provides a Python API and JSON command-line tool for evaluating two unordered complex-zero snapshots. It returns `NONE`, `UNCERTAIN`, or `ALERT`, together with the selected pair, estimated time, gate diagnostics, and the frozen configuration. The detector requires zeros as input; domain-specific raw-data adapters remain separate research work.
+
 ## Calibration reported in v0.1
 
 ```text
