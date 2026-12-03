@@ -1,0 +1,10 @@
+{
+  "compared_rates": 480,
+  "ci_overlap": 477,
+  "independent_inside_original_ci": 442,
+  "original_inside_independent_ci": 437,
+  "directions": 480,
+  "direction_agreement": 473,
+  "opposite_nonzero": 5,
+  "zero_vs_nonzero": 2
+}
