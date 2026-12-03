@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it using the metadata below."
+title: "Structural Zero Dynamics (SZD)"
+type: software
+authors:
+  - family-names: "Lin"
+    given-names: "Hui-Pi"
+    orcid: "https://orcid.org/0009-0006-2536-7716"
+repository-code: "https://github.com/LIN-HUI-PI/Structural-Zero-Dynamics-SZD-"
+version: "0.1"
+date-released: "2026-12-03"
+license: "CC-BY-4.0"
