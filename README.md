@@ -44,6 +44,10 @@ src/                    executable implementations
 
 [SZD Detector v0.1](detector-v0.1/) provides a Python API and JSON command-line tool for evaluating two unordered complex-zero snapshots. It returns `NONE`, `UNCERTAIN`, or `ALERT`, together with the selected pair, estimated time, gate diagnostics, and the frozen configuration. The detector requires zeros as input; domain-specific raw-data adapters remain separate research work.
 
+## End-to-end adapter prototype｜端到端轉換原型
+
+The [bistable AR-root prototype](prototype-bistable-ar/) connects a controlled nonlinear time series to rolling AR(4) characteristic roots and then to SZD Detector v0.1. Its first frozen run is a negative transfer result: the simulated transition occurred, while detector D issued no alerts because the AR-root closing intervals did not satisfy the heat-flow-calibrated closing band. The thresholds were retained without post-result tuning.
+
 ## Calibration reported in v0.1
 
 ```text
