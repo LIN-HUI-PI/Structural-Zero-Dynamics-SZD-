@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "structural-zero-dynamics"
+version = "0.1.0"
+description = "Executable reproducibility tool for Structural Zero Dynamics v0.1"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "CC-BY-4.0"}
+authors = [
+  {name = "Hui-Pi Lin"}
+]
+dependencies = [
+  "numpy>=1.26,<3",
+  "scipy>=1.11,<2",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+szd = "szd.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["szd"]
+include-package-data = true
+
+[tool.setuptools.package-data]
+szd = ["decisions.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

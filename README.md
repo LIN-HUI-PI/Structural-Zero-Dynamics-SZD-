@@ -58,6 +58,33 @@ eta_max = 0.2
 
 Calibration and test used different systems and random seeds. Thresholds were frozen before test evaluation.
 
+## Executable tool｜可執行工具
+
+Python 3.10 or newer is required.
+
+```bash
+git clone https://github.com/LIN-HUI-PI/Structural-Zero-Dynamics-SZD-.git
+cd Structural-Zero-Dynamics-SZD-
+python -m pip install -e .
+```
+
+Run the fast checks and inspect the frozen configuration:
+
+```bash
+szd info
+szd quickcheck
+```
+
+Run the complete frozen experiment in the required order:
+
+```bash
+OPENBLAS_NUM_THREADS=1 szd run calibration --output szd-output --workers 6
+OPENBLAS_NUM_THREADS=1 szd run test --output szd-output --workers 6
+szd verify --output szd-output
+```
+
+The test phase refuses to start unless calibration has already created `frozen.json`. Full instructions are in [Reproducing SZD v0.1](docs/REPRODUCING.md).
+
 ## Reproducibility status
 
 The main historical implementation and a separate ChatGPT reimplementation were compared. The independent implementation rewrote observed-root matching, feature computation, calibration, and detector decisions. Shared system generation and ground-truth labelling are explicitly identified as a remaining dependency in the earlier review record; later artifacts are retained separately rather than described as stronger evidence than they provide.
